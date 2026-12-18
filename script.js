@@ -5,7 +5,7 @@ async function loadServices() {
     const serviceDropdown = document.getElementById("selected-service");
 
     try {
-        const response = await fetch("data/practice-data.csv");
+        const response = await fetch("./practice-data.csv");
 
         if (!response.ok) {
             throw new Error("CSV file not found");
