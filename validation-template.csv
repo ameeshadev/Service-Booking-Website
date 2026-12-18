@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Booking should be submitted successfully,Booking submitted successfully,PASS,Screenshot of successful booking
+T02,Missing or empty input,Required fields should not allow empty submission,Required field warning displayed,PASS,Screenshot of empty form validation
+T03,Constraint violation,Past booking date should be rejected,Please select today or a future date alert displayed,PASS,Screenshot of past date validation
