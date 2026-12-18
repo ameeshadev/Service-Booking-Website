@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Booking Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Service Booking</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#services">Services</a>
+            <a href="#booking-section">Booking</a>
+            <a href="#my-bookings">My Bookings</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Book Your Service Easily</h2>
+            <p>Find the right service and book your available slot.</p>
+            <a href="#services" class="btn">Explore Services</a>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+            <div id="service-list">
+                Loading services...
+            </div>
+
+<div id="booking-section">
+    <h2>Book Your Service</h2>
+
+    <form id="booking-form">
+        <label>Your Name</label>
+        <input type="text" id="customer-name"
+               placeholder="Enter your name" required>
+
+        <label>Select Service</label>
+        <select id="selected-service" required>
+            <option value="">Choose a service</option>
+        </select>
+
+        <label>Booking Date</label>
+        <input type="date" id="booking-date" required>
+
+        <label>Available Slot</label>
+        <input type="text" id="booking-slot"
+               placeholder="Enter available slot" required>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+    <p id="booking-message"></p>
+</div>
+
+        </section>
+
+        <section id="my-bookings">
+            <h2>My Bookings</h2>
+
+            <div id="booking-list">
+                 No bookings yet.
+            </div>
+        </section>
+
+    </main>
+
+    
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p>Need help with your booking?</p>
+        <p>Email: support@servicebooking.com</p>
+        <p>We are happy to help you!</p>
+        <p class="copyright">
+            © 2026 Service Booking Website. All Rights Reserved.
+        </p>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
